@@ -5,7 +5,7 @@
     <link>https://oliviergimenez.github.io/</link>
       <atom:link href="https://oliviergimenez.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description>Olivier Gimenez</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© Olivier Gimenez 2026</copyright><lastBuildDate>Fri, 04 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© Olivier Gimenez 2026</copyright><lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://oliviergimenez.github.io/img/flyfishing.jpg</url>
       <title>Olivier Gimenez</title>
@@ -15,65 +15,76 @@
     <item>
       <title>Current lab members</title>
       <link>https://oliviergimenez.github.io/people/current/</link>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://oliviergimenez.github.io/people/current/</guid>
       <description>&lt;br&gt;
+&lt;hr&gt; 
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/cyrielle.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;Cyrielle Ballester&lt;/strong&gt; (engineer 2026) is working on a citizen science program to monitor animal communities along the Lez river in Montpellier.&lt;/p&gt;
+&lt;hr&gt; 
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/capucine.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Capucine Benoit-Grignard&lt;/strong&gt; (PhD 2026-2029) is studying the ecology and management of aquatic invasive alien rodents in France. She is co-supervised by 
+&lt;a href=&#34;https://www.univ-angers.fr/fr/acces-directs/annuaire-2/p/a/uduser-olivier-pays-fr.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Olivier Pays-Volard&lt;/a&gt; and 
+&lt;a href=&#34;https://scholar.google.com/citations?user=i9CrTMoAAAAJ&amp;amp;hl=fr&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Anne Mimet&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt; 
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/alix.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
+&lt;a href=&#34;https://alixcosquer.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alix Cosquer&lt;/a&gt;&lt;/strong&gt; (post-doc 2025-2027) works on a framework for assessing scientific outreach actions. This is joint work with Charlotte Francesiaz from the 
+&lt;a href=&#34;https://ofb.gouv.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;French Office of Biodiversity&lt;/a&gt; and colleagues from the city and metropolis of Montpellier.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/katherine.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Katherine Hébert&lt;/strong&gt; (post-doc 2026-2028) is working on protected areas as a nature based-solution for climate change adaptation (read more about the project 
+&lt;a href=&#34;https://www.fondationbiodiversite.fr/en/the-frb-in-action/programs-and-projects/le-cesab/kh-protected-areas/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;). This is joint work with 
+&lt;a href=&#34;https://celinebellard.wordpress.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Céline Bellard&lt;/a&gt; and 
+&lt;a href=&#34;https://tourduvalat.org/staff/elie-gaget/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Elie Gaget&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt; 
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/paul.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Paul Méry&lt;/strong&gt; (PhD 2025-2028) is modelling the spatio-temporal dynamics of predator-prey systems. He is co-supervised by 
+&lt;a href=&#34;https://hillairet.perso.math.cnrs.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Matthieu Hillairet&lt;/a&gt;, 
+&lt;a href=&#34;https://hqueffel.pages.math.cnrs.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Hoel Queffelec&lt;/a&gt; and 
+&lt;a href=&#34;https://sites.google.com/view/guerand/accueil&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jessica Guérand&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt; 
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/mathildemichel.png&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
+&lt;a href=&#34;https://www.linkedin.com/in/mathilde-michel-bioacoustics/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Mathilde Michel&lt;/a&gt;&lt;/strong&gt; (post-doc 2027) works on estimating the distribution and abundance of cetaceans in the Pelagos Sanctuary (CETAMAR). This is joint work with Valentin Lauret and colleagues from the 
+&lt;a href=&#34;https://miraceti.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;MIRACETI&lt;/a&gt; NGO.&lt;/p&gt;
+&lt;hr&gt; 
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/cyril.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
+&lt;a href=&#34;http://cyrilmilleret.info/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cyril Milleret&lt;/a&gt;&lt;/strong&gt; (post-doc 2024-2027) works on spatial explicit capture-recapture models for estimating the abundance of wolf in France. This is joint work with Jean-Michel Vandel from 
+&lt;a href=&#34;https://ofb.gouv.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;French Office of Biodiversity&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt; 
 &lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/camille.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Camille Mottier&lt;/strong&gt; (PhD 2025-2029) is modelling the spatial dynamics of coypus at multiple scales. She is co-supervised by 
 &lt;a href=&#34;https://imag.umontpellier.fr/~peyhardi/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jean Peyhardi&lt;/a&gt;, 
 &lt;a href=&#34;https://sites.google.com/view/guerand/accueil&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jessica Guérand&lt;/a&gt; and 
 &lt;a href=&#34;https://seguin.perso.math.cnrs.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Nicolas Seguin&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/berenice.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Bérénice Givord-Coupeau&lt;/strong&gt; (PhD 2026-2029) is studying the ecology and management of aquatic invasive alien rodents in France. She is co-supervised by 
-&lt;a href=&#34;https://www.univ-angers.fr/fr/acces-directs/annuaire-2/p/a/uduser-olivier-pays-fr.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Olivier Pays-Volard&lt;/a&gt; and 
-&lt;a href=&#34;https://scholar.google.com/citations?user=i9CrTMoAAAAJ&amp;amp;hl=fr&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Anne Mimet&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/carolina.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
+&lt;a href=&#34;https://www.cibio.up.pt/en/people/details/carolina-nogueira/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Carolina Nogueira&lt;/a&gt;&lt;/strong&gt; (PhD 2025-2028) works on the large-scale assessment of wildlife translocations success across Africa. This is joint work with 
+&lt;a href=&#34;https://www.africanparks.org/about-us/our-people/pedro-monterroso-1&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Pedro Monterroso&lt;/a&gt; from 
+&lt;a href=&#34;https://www.cibio.up.pt/en/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CIBIO&lt;/a&gt; at the university of Porto and 
+&lt;a href=&#34;https://www.africanparks.org/about-us/our-people/dr-angela-gaylard&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Angela Gaylard&lt;/a&gt; from the NGO 
+&lt;a href=&#34;https://www.africanparks.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;African Parks&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/katherine.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Katherine Hébert&lt;/strong&gt; (post-doc 2026-2028) is working on protected areas as a nature based-solution for climate change adaptation (read more about the project 
-&lt;a href=&#34;https://www.fondationbiodiversite.fr/en/the-frb-in-action/programs-and-projects/le-cesab/kh-protected-areas/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;). This is joint work with 
-&lt;a href=&#34;https://celinebellard.wordpress.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Céline Bellard&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/lea.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;
+&lt;a href=&#34;https://www.terroiko.fr/fr/lea-pautrel&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Léa Pautrel&lt;/a&gt;&lt;/strong&gt; (post-doc 2026-2027) is investigating the use of deep learning coupled with species distribution models to map animal populations in Occitanie. This is joint work with 
+&lt;a href=&#34;https://marieetienne.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Marie-Pierre Etienne&lt;/a&gt; and 
+&lt;a href=&#34;https://www.terroiko.fr/fr/sylvain-moulherat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sylvain Moulherat&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt; 
 &lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/elise.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Elise Say-Sallaz&lt;/strong&gt; (post-doc 2026-2028) is investigating will investigate how hunting, lynx predation, climate and disease shape chamois and roe deer demography and behaviour (read more about the projet 
 &lt;a href=&#34;https://www.ecolemm.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;). This is joint work with 
 &lt;a href=&#34;https://www.cefe.cnrs.fr/fr/recherche/bc/dpb/862-c/4082-marion-valeix-fr&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Marion Valeix&lt;/a&gt;, Sonia Saïd, Maryline Pellerin, Jean-Baptiste Fanjul and 
 &lt;a href=&#34;http://cyrilmilleret.info/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cyril Milleret&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/paul.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Paul Méry&lt;/strong&gt; (PhD 2025-2028) is modelling the spatio-temporal dynamics of predator-prey systems. He is co-supervised by 
-&lt;a href=&#34;https://hillairet.perso.math.cnrs.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Matthieu Hillairet&lt;/a&gt; and 
-&lt;a href=&#34;https://sites.google.com/view/guerand/accueil&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jessica Guérand&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/CamilleSchatz.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
+&lt;a href=&#34;https://www.linkedin.com/in/camille-schatz/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Camille Schatz&lt;/a&gt;&lt;/strong&gt; (post-doc 2027-2028) works on the assessment of the impact of wind farms on the Bottlenose dolphin in the Gulf of Lion (IDEOL). This is joint work with Valentin Lauret and colleagues from the 
+&lt;a href=&#34;https://miraceti.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;MIRACETI&lt;/a&gt; NGO.&lt;/p&gt;
 &lt;hr&gt; 
 &lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/louiss.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Louis Schroll&lt;/strong&gt; (PhD 2026-2029) is integrating predator-prey interactions and adaptive decision-making for the management of species of socio-ecological concern. He is co-supervised by 
 &lt;a href=&#34;https://www.cefe.cnrs.fr/fr/recherche/bc/bbp/1052-ec/3841-sarah-cubaynes&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sarah Cubaynes&lt;/a&gt;, 
 &lt;a href=&#34;https://lbbe.univ-lyon1.fr/fr/annuaires-des-membres/devillard-sebastien&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sébastien Devillard&lt;/a&gt;, 
 &lt;a href=&#34;https://cv.hal.science/sandrine-ruette&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sandrine Ruette&lt;/a&gt; and 
 &lt;a href=&#34;https://cv.hal.science/guillaume-souchay&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Guillaume Souchay&lt;/a&gt;.&lt;/p&gt;
-&lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/cyrielle.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;Cyrielle Ballester&lt;/strong&gt; (engineer 2026) is working on a citizen science program to monitor animal communities along the Lez river in Montpellier.&lt;/p&gt;
-&lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/lea.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;
-&lt;a href=&#34;https://www.terroiko.fr/fr/lea-pautrel&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Léa Pautrel&lt;/a&gt;&lt;/strong&gt; (post-doc 2026-2027) is investigating the use of deep learning coupled with species distribution models to map animal populations in Occitanie.&lt;/p&gt;
-&lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/alix.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
-&lt;a href=&#34;https://alixcosquer.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alix Cosquer&lt;/a&gt;&lt;/strong&gt; (post-doc 2025-2027) works on a framework for assessing scientific outreach actions. This is joint work with Charlotte Francesiaz from the 
-&lt;a href=&#34;https://ofb.gouv.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;French Office of Biodiversity&lt;/a&gt; and colleagues from the city and metropolis of Montpellier.&lt;/p&gt;
-&lt;hr&gt;
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/simon.jpeg&#34; alt=&#34;&#34;&gt;
-&lt;strong&gt;
-&lt;a href=&#34;https://www.researchgate.net/profile/Simon-Lacombe-3&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Simon Lacombe&lt;/a&gt;&lt;/strong&gt; (PhD 2023-2026) is studying the drivers of European otter recolonization in France using non-invasive sampling and statistical ecology. He is co-supervised by Sébastien Devillard.&lt;/p&gt;
-&lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/cyril.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
-&lt;a href=&#34;http://cyrilmilleret.info/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cyril Milleret&lt;/a&gt;&lt;/strong&gt; (post-doc 2024-2027) works on spatial explicit capture-recapture models for estimating the abundance of wolf in France. This is joint work with Christophe Duchamp and Jean-Michel Vandel from 
-&lt;a href=&#34;https://ofb.gouv.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;French Office of Biodiversity&lt;/a&gt;.&lt;/p&gt;
-&lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/carolina.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
-&lt;a href=&#34;https://www.cibio.up.pt/en/people/details/carolina-nogueira/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Carolina Nogueira&lt;/a&gt;&lt;/strong&gt; (PhD 2025-2028) works on the large-scale assessment of wildlife translocations success across Africa. This is joint work with Pedro Monterroso, Angela Gaylard from 
-&lt;a href=&#34;https://www.cibio.up.pt/en/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CIBIO&lt;/a&gt; at the university of Porto.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Former lab members</title>
       <link>https://oliviergimenez.github.io/people/alumni/</link>
-      <pubDate>Sun, 16 Aug 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://oliviergimenez.github.io/people/alumni/</guid>
       <description>&lt;br&gt;
 &lt;hr&gt;
@@ -81,6 +92,11 @@
 &lt;a href=&#34;https://oliviergimenez.github.io/MasterStudents.pdf&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt;
 &lt;br&gt;
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/simon.jpeg&#34; alt=&#34;&#34;&gt;
+&lt;strong&gt;
+&lt;a href=&#34;https://www.researchgate.net/profile/Simon-Lacombe-3&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Simon Lacombe&lt;/a&gt;&lt;/strong&gt; (PhD 2023-2026) studied the drivers of European otter recolonization in France using non-invasive sampling and statistical ecology. He was co-supervised by 
+&lt;a href=&#34;https://lbbe.univ-lyon1.fr/fr/annuaires-des-membres/devillard-sebastien&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sébastien Devillard&lt;/a&gt;. Simon is now a post-doc at CEFE.&lt;/p&gt;
+&lt;hr&gt; 
 &lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/cassie.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
 &lt;a href=&#34;https://cassiespeakman.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cassie Speakman&lt;/a&gt;&lt;/strong&gt; (post-doc 2024-2026) works on the population consequences of human disturbance on small carnivores. This is joint work with Sandrine Ruette from 
 &lt;a href=&#34;https://ofb.gouv.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;French Office of Biodiversity&lt;/a&gt;. Cassie is now a post-doc at RMIT university in Melbourne, Australia.&lt;/p&gt;
@@ -300,18 +316,22 @@ biodiversity patterns at large scale and worked in conservation biogeography
     <item>
       <title>Papers</title>
       <link>https://oliviergimenez.github.io/publication/papers/</link>
-      <pubDate>Sun, 16 Aug 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://oliviergimenez.github.io/publication/papers/</guid>
       <description>&lt;hr&gt;
 &lt;p&gt;&lt;strong&gt;Preprints&lt;/strong&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
-&lt;p&gt;Gimenez, O., A. Keller, C. Milleret (2026). 
-&lt;a href=&#34;https://arxiv.org/abs/2605.09064v2&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bayesian decision theory for wildlife management under uncertainty: from inference to action&lt;/a&gt; arXiv preprint&lt;/p&gt;
+&lt;p&gt;Gimenez O., A. G. Keller, L. Marescot, C. Boettiger, C. Speakman (2026). 
+&lt;a href=&#34;https://www.biorxiv.org/content/10.64898/2026.09.05.749566v1&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Using stochastic dynamic programming for making decisions about invasive species&lt;/a&gt;. bioRxiv preprint&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Gimenez, O., C. Mottier, C. Giacomel, J. Blanchet, S. Perret, A. Lucas, C. de Franceschi, N. Vazzoler, M. Lecouturier, R. Duda, K. Berthier, T. Le Brun, N. Lescureux, F. Rosell, C. A. Robstad, E. Artige, S. Piry, M. Cianchetti-Benedetti, N. Charbonnel (2026). 
-&lt;a href=&#34;https://doi.org/10.21203/rs.3.rs-9630153/v1&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;A rapid glue-on GPS tagging protocol for coypu (Myocastor coypus)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Mottier C., I. Lang, J. Nicolas, O. Gimenez (2026). 
+&lt;a href=&#34;https://arxiv.org/abs/2610.29365&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Using Temporal Replication and Partial Pooling to Improve Practical Identifiability in Presence-Only Poisson Point Process Models&lt;/a&gt;. arXiv preprint&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Ballester C., S. Lacombe, S. Devillard, L. D&amp;rsquo;Hollande, Y. Raulet, V. Sablain, G. Didier, R. Mathevet, C. Miaud, C. Oyon, S. Richarte, S. Rouvière, A. Valentini, N. Vazzoler-Antoine, O. Gimenez (2026). 
+&lt;a href=&#34;https://www.biorxiv.org/content/10.64898/2026.09.11.749317v1.abstract&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Environmental DNA enables rapid detection of invasive coypu and complements camera trapping&lt;/a&gt;. bioRxiv preprint&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Lacombe, S., S. Devillard, C. Kauffmann, O. Gimenez (2026). 
@@ -330,12 +350,28 @@ biodiversity patterns at large scale and worked in conservation biogeography
 &lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
+&lt;p&gt;Gimenez, O., A. Keller, C. Milleret (2026). 
+&lt;a href=&#34;https://besjournals.onlinelibrary.wiley.com/doi/full/10.1002/2688-8319.70366&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bayesian decision theory for wildlife management under uncertainty: From inference to action.&lt;/a&gt; &lt;em&gt;Ecological Solutions and Evidence&lt;/em&gt; 7: e70366.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Kervellec, M., O. Gimenez, A. Sanz-Pérez, W. Zhang, R. Sollmann, R. Bischof, P. Dupont, P. de Valpine, D. Turek, C. Vanpé, P.-Y. Quenette, J. Sentilles, V. Sazatornil, S. Palazón, I. A. Jordana, R. Jato, M. M. Elósegui Irurtia, J. Solà de la Torre, C. Milleret (2026). 
+&lt;a href=&#34;https://oliviergimenez.github.io/pubs/KervellecMilleret2026.pdf&#34;&gt;A Non-Euclidean Movement Model to Quantify Landscape Connectivity with Open Spatial Capture–Recapture Models&lt;/a&gt; &lt;em&gt;Ecology&lt;/em&gt; 107: e70480.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Maurer, G., O. Gimenez, B. Mulot, N. Lescureux (2027). 
+&lt;a href=&#34;https://link.springer.com/article/10.1007/s10745-026-00798-8&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;How Changes in Elephant-Handling Practices Shape Human Perceptions of Their Wild Conspecifics&lt;/a&gt; &lt;em&gt;Human Ecology&lt;/em&gt; 55: 39.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Gimenez, O., C. Mottier, C. Giacomel, J. Blanchet, S. Perret, A. Lucas, C. de Franceschi, N. Vazzoler, M. Lecouturier, R. Duda, K. Berthier, T. Le Brun, N. Lescureux, F. Rosell, C. A. Robstad, E. Artige, S. Piry, M. Cianchetti-Benedetti, N. Charbonnel (2026). 
+&lt;a href=&#34;https://oliviergimenez.github.io/pubs/glueonGPScoypu2026.pdf&#34;&gt;A glue-on GPS tagging protocol for coypu (Myocastor coypus): insights from a pilot study&lt;/a&gt; &lt;em&gt;European Journal of Wildlife Research&lt;/em&gt; 72: 155.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
 &lt;p&gt;Gimenez, O., S. Ranc, Y. Raulet, C. Delaire, V. Sablain, A. Dubost, B. Franc, P. Dias, A. Cosquer (2026). 
 &lt;a href=&#34;https://revue-set.fr/article/view/9749&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Médiation scientifique autour de la préservation des zones humides : le bassin versant du Lez (Montpellier, France) et la loutre d’Europe (Lutra lutra) comme cas d’étude&lt;/a&gt; &lt;em&gt;Sciences, Eaux et Territoires&lt;/em&gt; 50 (9749): 1-7.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Lacombe, S., S. Devillard, L. D&amp;rsquo;Hollande, Y. Raulet, V. Sablain, L. Barbu, G. Didier, R. Mathevet, C. Miaud, C. Oyon, E. le Pommelet, S. Richarte, S. Rouvière, A. Valentini, N. Vazzoler-Antoine, O. Gimenez (2026). 
-&lt;a href=&#34;https://oliviergimenez.github.io/pubs/lacombe2026ancons.pdf&#34;&gt;Comparative efficiency of eDNA, camera traps and scat surveys to detect a semi-aquatic mammal across multiple catchments&lt;/a&gt; &lt;em&gt;Animal Conservation&lt;/em&gt; in press.&lt;/p&gt;
+&lt;a href=&#34;https://oliviergimenez.github.io/pubs/lacombe2026ancons.pdf&#34;&gt;Comparative efficiency of eDNA, camera traps and scat surveys to detect a semi-aquatic mammal across multiple catchments&lt;/a&gt; &lt;em&gt;Animal Conservation&lt;/em&gt; 29: 594-605.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Carpentier, C.A.E., M. Heurich, O. Devineau, O. Gimenez, J. D. C. Linnell (2026). 
@@ -363,7 +399,7 @@ biodiversity patterns at large scale and worked in conservation biogeography
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Speakman C., O. Gimenez, N. H. Schumaker, S. M. Watkins, J.-M. Vandel, M. Mathevet, S. Ruette &amp;amp; S. Devillard (2025). 
-&lt;a href=&#34;https://link.springer.com/article/10.1007/s10980-025-02282-y&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Accounting for spatial heterogeneity in trapping pressure and its impact on population dynamics of sympatric pine and stone martens&lt;/a&gt; &lt;em&gt;Landscape Ecology&lt;/em&gt;.&lt;/p&gt;
+&lt;a href=&#34;https://link.springer.com/article/10.1007/s10980-025-02282-y&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Accounting for spatial heterogeneity in trapping pressure and its impact on population dynamics of sympatric pine and stone martens&lt;/a&gt; &lt;em&gt;Landscape Ecology&lt;/em&gt; 41: 22.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Grente O., T. Opitz, C. Duchamp, N. Drouet-Hoguet, S. Chamaillé-Jammes, O. Gimenez (2025). 
@@ -447,7 +483,7 @@ Grosset S., Michaux J., Beaumariage A., André A. &amp;amp; Devillard S. 2025.
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Morin A., O. Gimenez, L. L. Sousa, J. Seymour-Smith, H. O&amp;rsquo;Donnell, M.-L. Delignette-Muller, D. Madhlamoto, A. J. Loveridge, M. Valeix (2024). 
-&lt;a href=&#34;https://www.sciencedirect.com/science/article/pii/S0006320724003392&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Response of a carnivore community to water management in a semi-arid savanna&lt;/a&gt;. &lt;em&gt;Biological Conservation&lt;/em&gt; 299.&lt;/p&gt;
+&lt;a href=&#34;https://www.sciencedirect.com/science/article/pii/S0006320724003392&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Response of a carnivore community to water management in a semi-arid savanna&lt;/a&gt;. &lt;em&gt;Biological Conservation&lt;/em&gt; 299: 110777.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Lauret V., O. Gimenez, H. Labach, N. Lescureux (2024). 
@@ -1266,9 +1302,24 @@ Grosset S., Michaux J., Beaumariage A., André A. &amp;amp; Devillard S. 2025.
     <item>
       <title>Talks</title>
       <link>https://oliviergimenez.github.io/talks/talk/</link>
-      <pubDate>Tue, 23 Dec 2025 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://oliviergimenez.github.io/talks/talk/</guid>
       <description>&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Conférence immersive sur la loutre d&amp;rsquo;Europe et le fleuve Lez dans le cadre des 
+&lt;a href=&#34;https://echappeesinattendues.cnrs.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Échappées inattendues du CNRS&lt;/a&gt;. 2-3-4 octobre 2026. Les diapos et le texte sont disponibles 
+&lt;a href=&#34;https://sdrive.cnrs.fr/s/bpbpEyDRFRG8tzC&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ici&lt;/a&gt; et 
+&lt;a href=&#34;https://sdrive.cnrs.fr/s/5bqNmgkNCSHBgTq&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;là&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Talk at the annual conference of the French National Research Group in Statistical Ecology &amp;lsquo;Bayesian Decision Theory for Wildlife Management under Uncertainty&amp;rsquo;. 26-27 May 2026. Slides available 
+&lt;a href=&#34;https://doi.org/10.6084/m9.figshare.35083126&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Conférence 
+&lt;a href=&#34;https://www.billetweb.fr/loutre-sur-le-lez-comprendre-la-biodiversite-en-ville&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&amp;lsquo;Loutre sur le Lez : comprendre la biodiversité en ville&amp;rsquo;&lt;/a&gt; à Planet Ocean (aquarium Montpellier). 10 mars 2026. Les diapos de la présentation sont 
+&lt;a href=&#34;https://doi.org/10.6084/m9.figshare.35448622&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ici&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Présentation du projet LeptoNex à la 13ème réunion du 
 &lt;a href=&#34;https://especes-exotiques-envahissantes.fr/reseau-dexpertise-scientifique-et-technique/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Réseau d&amp;rsquo;expertise scientifique et technique sur les espèces exotiques envahissantes&lt;/a&gt; et à l&amp;rsquo;assemblée générale de la 
@@ -1279,6 +1330,10 @@ Grosset S., Michaux J., Beaumariage A., André A. &amp;amp; Devillard S. 2025.
 &lt;p&gt;Conférence avec Stéphanie Grosset sur la biodiversité du Lez dans le cadre d&amp;rsquo;une journée Science et Société de l&amp;rsquo;OSU OREME. 13 novembre 2025. La vidéo de la présentation est disponible 
 &lt;a href=&#34;https://www.youtube.com/watch?v=woOTTC2E_hw&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ici&lt;/a&gt; et les diapos 
 &lt;a href=&#34;https://doi.org/10.6084/m9.figshare.30940874&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;là&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Talk at the annual seminar of the Center for Environmental Economics - Montpellier &amp;lsquo;Structured decision making, wildlife management and dynamic programming&amp;rsquo;. 2-3 October 2025. Slides available 
+&lt;a href=&#34;https://doi.org/10.6084/m9.figshare.35448547&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Conférence Pint of Science &amp;ldquo;Au fil de l’eau du Lez : à la découverte de la loutre d’Europe sur Montpellier&amp;rdquo;. 20 mai 2025. La présentation est disponible 
@@ -1473,9 +1528,45 @@ World Marine Mammal Conference. 2019, Barcelona Spain.
     <item>
       <title>Books and book chapters</title>
       <link>https://oliviergimenez.github.io/publication/books/</link>
-      <pubDate>Sun, 16 Aug 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://oliviergimenez.github.io/publication/books/</guid>
       <description>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure id=&#34;figure-gimenez-o-2027-introduction-to-bayesian-statistics-with-r-using-nimble-and-brmshttpswwwtaylorfranciscombooksmono1012019781042064908introduction-bayesian-statistics-using-nimble-brms-olivier-gimenez&#34;&gt;
+
+
+  &lt;a data-fancybox=&#34;&#34; href=&#34;https://oliviergimenez.github.io/img/cover-crc-bayesbook.png&#34; data-caption=&#34;Gimenez O. (2027). 
+Introduction to Bayesian statistics with R using Nimble and brms.&#34;&gt;
+
+
+  &lt;img src=&#34;https://oliviergimenez.github.io/img/cover-crc-bayesbook.png&#34; alt=&#34;&#34; width=&#34;60%&#34; &gt;
+&lt;/a&gt;
+
+
+  
+  
+  &lt;figcaption&gt;
+    Gimenez O. (2027). 
+&lt;a href=&#34;https://www.taylorfrancis.com/books/mono/10.1201/9781042064908/introduction-bayesian-statistics-using-nimble-brms-olivier-gimenez&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Introduction to Bayesian statistics with R using Nimble and brms.&lt;/a&gt;
+  &lt;/figcaption&gt;
+
+
+&lt;/figure&gt;
+
+
 
 
 
@@ -1843,9 +1934,11 @@ Modèles de mélange en capture-recapture. Dans Modèles à variables latentes e
     <item>
       <title>Workshops</title>
       <link>https://oliviergimenez.github.io/talks/workshop/</link>
-      <pubDate>Tue, 23 Dec 2025 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://oliviergimenez.github.io/talks/workshop/</guid>
-      <description>&lt;p&gt;Nov-Dec, 2025. Bayesian statistics with R for Master and PhD students. Slides and videos 
+      <description>&lt;p&gt;Nov-Dec, 2026. Bayesian statistics with R for Master and PhD students. Slides and videos 
+&lt;a href=&#34;https://oliviergimenez.github.io/bayesian-stats-with-R/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Nov-Dec, 2025. Bayesian statistics with R for Master and PhD students. Slides and videos 
 &lt;a href=&#34;https://oliviergimenez.github.io/bayesian-stats-with-R/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;March 20, 2025. 1-day workshop Introduction to Bayesian statistics with R and Nimble.&lt;/p&gt;
 &lt;p&gt;July 12-13, 2023. Workshop on Bayesian capture-recapture inference with hidden Markov models in R and Nimble for the 
@@ -1885,6 +1978,14 @@ Modèles de mélange en capture-recapture. Dans Modèles à variables latentes e
 &lt;p&gt;2010-2018. 
 &lt;a href=&#34;http://www.phidot.org/forum/viewtopic.php?f=8&amp;amp;t=3553&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Multievent capture-recapture models&lt;/a&gt;. Montpellier, France.&lt;/p&gt;
 </description>
+    </item>
+    
+    <item>
+      <title>Nachos</title>
+      <link>https://oliviergimenez.github.io/my-project/external-project/nachos/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://oliviergimenez.github.io/my-project/external-project/nachos/</guid>
+      <description></description>
     </item>
     
     <item>

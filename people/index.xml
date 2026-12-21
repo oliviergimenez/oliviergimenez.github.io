@@ -5,7 +5,7 @@
     <link>https://oliviergimenez.github.io/people/</link>
       <atom:link href="https://oliviergimenez.github.io/people/index.xml" rel="self" type="application/rss+xml" />
     <description>People</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© Olivier Gimenez 2026</copyright><lastBuildDate>Fri, 04 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© Olivier Gimenez 2026</copyright><lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://oliviergimenez.github.io/img/flyfishing.jpg</url>
       <title>People</title>
@@ -15,65 +15,76 @@
     <item>
       <title>Current lab members</title>
       <link>https://oliviergimenez.github.io/people/current/</link>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://oliviergimenez.github.io/people/current/</guid>
       <description>&lt;br&gt;
+&lt;hr&gt; 
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/cyrielle.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;Cyrielle Ballester&lt;/strong&gt; (engineer 2026) is working on a citizen science program to monitor animal communities along the Lez river in Montpellier.&lt;/p&gt;
+&lt;hr&gt; 
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/capucine.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Capucine Benoit-Grignard&lt;/strong&gt; (PhD 2026-2029) is studying the ecology and management of aquatic invasive alien rodents in France. She is co-supervised by 
+&lt;a href=&#34;https://www.univ-angers.fr/fr/acces-directs/annuaire-2/p/a/uduser-olivier-pays-fr.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Olivier Pays-Volard&lt;/a&gt; and 
+&lt;a href=&#34;https://scholar.google.com/citations?user=i9CrTMoAAAAJ&amp;amp;hl=fr&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Anne Mimet&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt; 
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/alix.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
+&lt;a href=&#34;https://alixcosquer.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alix Cosquer&lt;/a&gt;&lt;/strong&gt; (post-doc 2025-2027) works on a framework for assessing scientific outreach actions. This is joint work with Charlotte Francesiaz from the 
+&lt;a href=&#34;https://ofb.gouv.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;French Office of Biodiversity&lt;/a&gt; and colleagues from the city and metropolis of Montpellier.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/katherine.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Katherine Hébert&lt;/strong&gt; (post-doc 2026-2028) is working on protected areas as a nature based-solution for climate change adaptation (read more about the project 
+&lt;a href=&#34;https://www.fondationbiodiversite.fr/en/the-frb-in-action/programs-and-projects/le-cesab/kh-protected-areas/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;). This is joint work with 
+&lt;a href=&#34;https://celinebellard.wordpress.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Céline Bellard&lt;/a&gt; and 
+&lt;a href=&#34;https://tourduvalat.org/staff/elie-gaget/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Elie Gaget&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt; 
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/paul.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Paul Méry&lt;/strong&gt; (PhD 2025-2028) is modelling the spatio-temporal dynamics of predator-prey systems. He is co-supervised by 
+&lt;a href=&#34;https://hillairet.perso.math.cnrs.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Matthieu Hillairet&lt;/a&gt;, 
+&lt;a href=&#34;https://hqueffel.pages.math.cnrs.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Hoel Queffelec&lt;/a&gt; and 
+&lt;a href=&#34;https://sites.google.com/view/guerand/accueil&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jessica Guérand&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt; 
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/mathildemichel.png&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
+&lt;a href=&#34;https://www.linkedin.com/in/mathilde-michel-bioacoustics/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Mathilde Michel&lt;/a&gt;&lt;/strong&gt; (post-doc 2027) works on estimating the distribution and abundance of cetaceans in the Pelagos Sanctuary (CETAMAR). This is joint work with Valentin Lauret and colleagues from the 
+&lt;a href=&#34;https://miraceti.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;MIRACETI&lt;/a&gt; NGO.&lt;/p&gt;
+&lt;hr&gt; 
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/cyril.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
+&lt;a href=&#34;http://cyrilmilleret.info/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cyril Milleret&lt;/a&gt;&lt;/strong&gt; (post-doc 2024-2027) works on spatial explicit capture-recapture models for estimating the abundance of wolf in France. This is joint work with Jean-Michel Vandel from 
+&lt;a href=&#34;https://ofb.gouv.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;French Office of Biodiversity&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt; 
 &lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/camille.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Camille Mottier&lt;/strong&gt; (PhD 2025-2029) is modelling the spatial dynamics of coypus at multiple scales. She is co-supervised by 
 &lt;a href=&#34;https://imag.umontpellier.fr/~peyhardi/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jean Peyhardi&lt;/a&gt;, 
 &lt;a href=&#34;https://sites.google.com/view/guerand/accueil&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jessica Guérand&lt;/a&gt; and 
 &lt;a href=&#34;https://seguin.perso.math.cnrs.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Nicolas Seguin&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/berenice.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Bérénice Givord-Coupeau&lt;/strong&gt; (PhD 2026-2029) is studying the ecology and management of aquatic invasive alien rodents in France. She is co-supervised by 
-&lt;a href=&#34;https://www.univ-angers.fr/fr/acces-directs/annuaire-2/p/a/uduser-olivier-pays-fr.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Olivier Pays-Volard&lt;/a&gt; and 
-&lt;a href=&#34;https://scholar.google.com/citations?user=i9CrTMoAAAAJ&amp;amp;hl=fr&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Anne Mimet&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/carolina.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
+&lt;a href=&#34;https://www.cibio.up.pt/en/people/details/carolina-nogueira/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Carolina Nogueira&lt;/a&gt;&lt;/strong&gt; (PhD 2025-2028) works on the large-scale assessment of wildlife translocations success across Africa. This is joint work with 
+&lt;a href=&#34;https://www.africanparks.org/about-us/our-people/pedro-monterroso-1&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Pedro Monterroso&lt;/a&gt; from 
+&lt;a href=&#34;https://www.cibio.up.pt/en/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CIBIO&lt;/a&gt; at the university of Porto and 
+&lt;a href=&#34;https://www.africanparks.org/about-us/our-people/dr-angela-gaylard&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Angela Gaylard&lt;/a&gt; from the NGO 
+&lt;a href=&#34;https://www.africanparks.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;African Parks&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/katherine.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Katherine Hébert&lt;/strong&gt; (post-doc 2026-2028) is working on protected areas as a nature based-solution for climate change adaptation (read more about the project 
-&lt;a href=&#34;https://www.fondationbiodiversite.fr/en/the-frb-in-action/programs-and-projects/le-cesab/kh-protected-areas/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;). This is joint work with 
-&lt;a href=&#34;https://celinebellard.wordpress.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Céline Bellard&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/lea.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;
+&lt;a href=&#34;https://www.terroiko.fr/fr/lea-pautrel&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Léa Pautrel&lt;/a&gt;&lt;/strong&gt; (post-doc 2026-2027) is investigating the use of deep learning coupled with species distribution models to map animal populations in Occitanie. This is joint work with 
+&lt;a href=&#34;https://marieetienne.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Marie-Pierre Etienne&lt;/a&gt; and 
+&lt;a href=&#34;https://www.terroiko.fr/fr/sylvain-moulherat&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sylvain Moulherat&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt; 
 &lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/elise.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Elise Say-Sallaz&lt;/strong&gt; (post-doc 2026-2028) is investigating will investigate how hunting, lynx predation, climate and disease shape chamois and roe deer demography and behaviour (read more about the projet 
 &lt;a href=&#34;https://www.ecolemm.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;). This is joint work with 
 &lt;a href=&#34;https://www.cefe.cnrs.fr/fr/recherche/bc/dpb/862-c/4082-marion-valeix-fr&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Marion Valeix&lt;/a&gt;, Sonia Saïd, Maryline Pellerin, Jean-Baptiste Fanjul and 
 &lt;a href=&#34;http://cyrilmilleret.info/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cyril Milleret&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/paul.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Paul Méry&lt;/strong&gt; (PhD 2025-2028) is modelling the spatio-temporal dynamics of predator-prey systems. He is co-supervised by 
-&lt;a href=&#34;https://hillairet.perso.math.cnrs.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Matthieu Hillairet&lt;/a&gt; and 
-&lt;a href=&#34;https://sites.google.com/view/guerand/accueil&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jessica Guérand&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/CamilleSchatz.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
+&lt;a href=&#34;https://www.linkedin.com/in/camille-schatz/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Camille Schatz&lt;/a&gt;&lt;/strong&gt; (post-doc 2027-2028) works on the assessment of the impact of wind farms on the Bottlenose dolphin in the Gulf of Lion (IDEOL). This is joint work with Valentin Lauret and colleagues from the 
+&lt;a href=&#34;https://miraceti.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;MIRACETI&lt;/a&gt; NGO.&lt;/p&gt;
 &lt;hr&gt; 
 &lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/louiss.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;Louis Schroll&lt;/strong&gt; (PhD 2026-2029) is integrating predator-prey interactions and adaptive decision-making for the management of species of socio-ecological concern. He is co-supervised by 
 &lt;a href=&#34;https://www.cefe.cnrs.fr/fr/recherche/bc/bbp/1052-ec/3841-sarah-cubaynes&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sarah Cubaynes&lt;/a&gt;, 
 &lt;a href=&#34;https://lbbe.univ-lyon1.fr/fr/annuaires-des-membres/devillard-sebastien&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sébastien Devillard&lt;/a&gt;, 
 &lt;a href=&#34;https://cv.hal.science/sandrine-ruette&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sandrine Ruette&lt;/a&gt; and 
 &lt;a href=&#34;https://cv.hal.science/guillaume-souchay&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Guillaume Souchay&lt;/a&gt;.&lt;/p&gt;
-&lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/cyrielle.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;Cyrielle Ballester&lt;/strong&gt; (engineer 2026) is working on a citizen science program to monitor animal communities along the Lez river in Montpellier.&lt;/p&gt;
-&lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/lea.jpg&#34; width=&#34;130&#34;&gt; &lt;strong&gt;
-&lt;a href=&#34;https://www.terroiko.fr/fr/lea-pautrel&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Léa Pautrel&lt;/a&gt;&lt;/strong&gt; (post-doc 2026-2027) is investigating the use of deep learning coupled with species distribution models to map animal populations in Occitanie.&lt;/p&gt;
-&lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/alix.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
-&lt;a href=&#34;https://alixcosquer.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Alix Cosquer&lt;/a&gt;&lt;/strong&gt; (post-doc 2025-2027) works on a framework for assessing scientific outreach actions. This is joint work with Charlotte Francesiaz from the 
-&lt;a href=&#34;https://ofb.gouv.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;French Office of Biodiversity&lt;/a&gt; and colleagues from the city and metropolis of Montpellier.&lt;/p&gt;
-&lt;hr&gt;
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/simon.jpeg&#34; alt=&#34;&#34;&gt;
-&lt;strong&gt;
-&lt;a href=&#34;https://www.researchgate.net/profile/Simon-Lacombe-3&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Simon Lacombe&lt;/a&gt;&lt;/strong&gt; (PhD 2023-2026) is studying the drivers of European otter recolonization in France using non-invasive sampling and statistical ecology. He is co-supervised by Sébastien Devillard.&lt;/p&gt;
-&lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/cyril.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
-&lt;a href=&#34;http://cyrilmilleret.info/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cyril Milleret&lt;/a&gt;&lt;/strong&gt; (post-doc 2024-2027) works on spatial explicit capture-recapture models for estimating the abundance of wolf in France. This is joint work with Christophe Duchamp and Jean-Michel Vandel from 
-&lt;a href=&#34;https://ofb.gouv.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;French Office of Biodiversity&lt;/a&gt;.&lt;/p&gt;
-&lt;hr&gt; 
-&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/carolina.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
-&lt;a href=&#34;https://www.cibio.up.pt/en/people/details/carolina-nogueira/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Carolina Nogueira&lt;/a&gt;&lt;/strong&gt; (PhD 2025-2028) works on the large-scale assessment of wildlife translocations success across Africa. This is joint work with Pedro Monterroso, Angela Gaylard from 
-&lt;a href=&#34;https://www.cibio.up.pt/en/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CIBIO&lt;/a&gt; at the university of Porto.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Former lab members</title>
       <link>https://oliviergimenez.github.io/people/alumni/</link>
-      <pubDate>Sun, 16 Aug 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://oliviergimenez.github.io/people/alumni/</guid>
       <description>&lt;br&gt;
 &lt;hr&gt;
@@ -81,6 +92,11 @@
 &lt;a href=&#34;https://oliviergimenez.github.io/MasterStudents.pdf&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt;
 &lt;br&gt;
+&lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/simon.jpeg&#34; alt=&#34;&#34;&gt;
+&lt;strong&gt;
+&lt;a href=&#34;https://www.researchgate.net/profile/Simon-Lacombe-3&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Simon Lacombe&lt;/a&gt;&lt;/strong&gt; (PhD 2023-2026) studied the drivers of European otter recolonization in France using non-invasive sampling and statistical ecology. He was co-supervised by 
+&lt;a href=&#34;https://lbbe.univ-lyon1.fr/fr/annuaires-des-membres/devillard-sebastien&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sébastien Devillard&lt;/a&gt;. Simon is now a post-doc at CEFE.&lt;/p&gt;
+&lt;hr&gt; 
 &lt;p&gt;&lt;img src=&#34;https://oliviergimenez.github.io/img/cassie.jpg&#34; width=&#34;150&#34;&gt; &lt;strong&gt;
 &lt;a href=&#34;https://cassiespeakman.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cassie Speakman&lt;/a&gt;&lt;/strong&gt; (post-doc 2024-2026) works on the population consequences of human disturbance on small carnivores. This is joint work with Sandrine Ruette from 
 &lt;a href=&#34;https://ofb.gouv.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;French Office of Biodiversity&lt;/a&gt;. Cassie is now a post-doc at RMIT university in Melbourne, Australia.&lt;/p&gt;

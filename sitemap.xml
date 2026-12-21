@@ -3,54 +3,63 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://oliviergimenez.github.io/people/current/</loc>
-    <lastmod>2026-09-04T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/people/alumni/</loc>
-    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/publication/papers/</loc>
-    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/talks/talk/</loc>
-    <lastmod>2025-12-23T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/publication/books/</loc>
-    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/talks/workshop/</loc>
-    <lastmod>2025-12-23T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://oliviergimenez.github.io/</loc>
-    <lastmod>2026-09-04T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://oliviergimenez.github.io/people/</loc>
-    <lastmod>2026-09-04T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://oliviergimenez.github.io/publication/</loc>
-    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://oliviergimenez.github.io/talks/</loc>
-    <lastmod>2025-12-23T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/categories/</loc>
-    <lastmod>2025-07-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://oliviergimenez.github.io/tags/gps/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/my-project/</loc>
-    <lastmod>2025-07-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://oliviergimenez.github.io/my-project/external-project/objectiflez/</loc>
-    <lastmod>2025-07-18T00:00:00+00:00</lastmod>
+    <loc>https://oliviergimenez.github.io/my-project/external-project/nachos/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://oliviergimenez.github.io/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://oliviergimenez.github.io/people/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/tags/pieges-photos/</loc>
-    <lastmod>2025-07-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/categories/project/</loc>
-    <lastmod>2025-07-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://oliviergimenez.github.io/publication/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/tags/science-citoyenne/</loc>
-    <lastmod>2025-07-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://oliviergimenez.github.io/tags/shs/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/tags/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://oliviergimenez.github.io/talks/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://oliviergimenez.github.io/my-project/external-project/objectiflez/</loc>
     <lastmod>2025-07-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/tags/ecologie-de-la-sante/</loc>
@@ -828,9 +837,6 @@
     <lastmod>2020-11-19T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/tags/sciences-sociales/</loc>
-    <lastmod>2020-11-19T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://oliviergimenez.github.io/tags/shs/</loc>
     <lastmod>2020-11-19T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://oliviergimenez.github.io/blog/deeplearning/</loc>

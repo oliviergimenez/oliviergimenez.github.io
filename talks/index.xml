@@ -5,7 +5,7 @@
     <link>https://oliviergimenez.github.io/talks/</link>
       <atom:link href="https://oliviergimenez.github.io/talks/index.xml" rel="self" type="application/rss+xml" />
     <description>Talks and workshops</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© Olivier Gimenez 2026</copyright><lastBuildDate>Tue, 23 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© Olivier Gimenez 2026</copyright><lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://oliviergimenez.github.io/img/flyfishing.jpg</url>
       <title>Talks and workshops</title>
@@ -15,9 +15,24 @@
     <item>
       <title>Talks</title>
       <link>https://oliviergimenez.github.io/talks/talk/</link>
-      <pubDate>Tue, 23 Dec 2025 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://oliviergimenez.github.io/talks/talk/</guid>
       <description>&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Conférence immersive sur la loutre d&amp;rsquo;Europe et le fleuve Lez dans le cadre des 
+&lt;a href=&#34;https://echappeesinattendues.cnrs.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Échappées inattendues du CNRS&lt;/a&gt;. 2-3-4 octobre 2026. Les diapos et le texte sont disponibles 
+&lt;a href=&#34;https://sdrive.cnrs.fr/s/bpbpEyDRFRG8tzC&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ici&lt;/a&gt; et 
+&lt;a href=&#34;https://sdrive.cnrs.fr/s/5bqNmgkNCSHBgTq&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;là&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Talk at the annual conference of the French National Research Group in Statistical Ecology &amp;lsquo;Bayesian Decision Theory for Wildlife Management under Uncertainty&amp;rsquo;. 26-27 May 2026. Slides available 
+&lt;a href=&#34;https://doi.org/10.6084/m9.figshare.35083126&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Conférence 
+&lt;a href=&#34;https://www.billetweb.fr/loutre-sur-le-lez-comprendre-la-biodiversite-en-ville&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&amp;lsquo;Loutre sur le Lez : comprendre la biodiversité en ville&amp;rsquo;&lt;/a&gt; à Planet Ocean (aquarium Montpellier). 10 mars 2026. Les diapos de la présentation sont 
+&lt;a href=&#34;https://doi.org/10.6084/m9.figshare.35448622&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ici&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Présentation du projet LeptoNex à la 13ème réunion du 
 &lt;a href=&#34;https://especes-exotiques-envahissantes.fr/reseau-dexpertise-scientifique-et-technique/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Réseau d&amp;rsquo;expertise scientifique et technique sur les espèces exotiques envahissantes&lt;/a&gt; et à l&amp;rsquo;assemblée générale de la 
@@ -28,6 +43,10 @@
 &lt;p&gt;Conférence avec Stéphanie Grosset sur la biodiversité du Lez dans le cadre d&amp;rsquo;une journée Science et Société de l&amp;rsquo;OSU OREME. 13 novembre 2025. La vidéo de la présentation est disponible 
 &lt;a href=&#34;https://www.youtube.com/watch?v=woOTTC2E_hw&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ici&lt;/a&gt; et les diapos 
 &lt;a href=&#34;https://doi.org/10.6084/m9.figshare.30940874&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;là&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Talk at the annual seminar of the Center for Environmental Economics - Montpellier &amp;lsquo;Structured decision making, wildlife management and dynamic programming&amp;rsquo;. 2-3 October 2025. Slides available 
+&lt;a href=&#34;https://doi.org/10.6084/m9.figshare.35448547&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Conférence Pint of Science &amp;ldquo;Au fil de l’eau du Lez : à la découverte de la loutre d’Europe sur Montpellier&amp;rdquo;. 20 mai 2025. La présentation est disponible 
@@ -222,9 +241,11 @@ World Marine Mammal Conference. 2019, Barcelona Spain.
     <item>
       <title>Workshops</title>
       <link>https://oliviergimenez.github.io/talks/workshop/</link>
-      <pubDate>Tue, 23 Dec 2025 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://oliviergimenez.github.io/talks/workshop/</guid>
-      <description>&lt;p&gt;Nov-Dec, 2025. Bayesian statistics with R for Master and PhD students. Slides and videos 
+      <description>&lt;p&gt;Nov-Dec, 2026. Bayesian statistics with R for Master and PhD students. Slides and videos 
+&lt;a href=&#34;https://oliviergimenez.github.io/bayesian-stats-with-R/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Nov-Dec, 2025. Bayesian statistics with R for Master and PhD students. Slides and videos 
 &lt;a href=&#34;https://oliviergimenez.github.io/bayesian-stats-with-R/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;March 20, 2025. 1-day workshop Introduction to Bayesian statistics with R and Nimble.&lt;/p&gt;
 &lt;p&gt;July 12-13, 2023. Workshop on Bayesian capture-recapture inference with hidden Markov models in R and Nimble for the 
